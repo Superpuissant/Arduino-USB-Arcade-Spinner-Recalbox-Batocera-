@@ -50,8 +50,6 @@ Button MODE
 Piezo Buzzer (+)
 	D9	Hardware PWM output (Timer 1)
 
-🛠️ Hardware & WiringExporter vers Sheets
-
 🎮 Controls & Navigation
 
 
