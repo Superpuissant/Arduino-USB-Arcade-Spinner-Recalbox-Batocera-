@@ -21,33 +21,58 @@ A complete, ultra-optimized firmware for Arduino Pro Micro / Leonardo (ATmega32U
 🛠️ Hardware & Wiring
 
 • Microcontroller: Arduino Pro Micro or Leonardo (ATmega32U4 required for native USB HID)
+
 • Rotary Encoder: Incremental quadrature optical encoder (e.g., 600 PPR, 5V)
+
 • Display: 128×64 I2C OLED (SH1106 controller, I2C address 0x3C)
+
 • Audio: Passive piezo buzzer
+
 • Buttons: 5 arcade pushbuttons (B, A, SELECT, START, MODE)
 
 Component	Arduino Pin (Pro Micro / Leonardo)	Notes
+
 Encoder Phase A
+
 	D0 (RX / INT2)	Hardware interrupt
+
 Encoder Phase B
+
 	D1 (TX / INT3)	Hardware interrupt
+
 OLED SDA
+
 	D2	Hardware I2C bus
+
 OLED SCL / SCK
+
 	D3	Hardware I2C bus
+
 OLED VCC
+
 	5V (or A0)	Display power
+
 Button A
+
 	D4	Internal pull-up enabled (connect to GND)
 Button B
+
 	D5	Internal pull-up enabled (connect to GND)
+	
 Button SELECT
+
 	D6	Internal pull-up enabled (connect to GND)
+	
 Button START
+
 	D14 (MISO)	Internal pull-up enabled (connect to GND)
+	
 Button MODE
+
 	D15 (SCLK)	Internal configuration button (connect to GND)
+	
 Piezo Buzzer (+)
+
 	D9	Hardware PWM output (Timer 1)
 
 🎮 Controls & Navigation
