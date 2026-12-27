@@ -81,32 +81,47 @@ Piezo Buzzer (+)
 Direct Shortcuts (Main Screen / In-Game)
 
 • MODE + B: Switch to MOUSE mode
+
 • MODE + A: Switch to ATARI mode
+
 • MODE + Wheel: Adjust sensitivity profile (1/10 to 10/10) on the fly
+
 • MODE (hold 1.5s): Open the Configuration Menu
 
 Configuration Menu
 
 • Wheel: Scroll through the 9 settings (MODE, PROFIL, SYSTEME, INVERSION, ACCEL., PRECIS A, TURBO, VOLUME, MINI-JEUX)
+
 • B: Toggle/change the selected setting or launch Mini-Games
+
 • A or MODE: Save settings to EEPROM and return to the main screen
+
 
 Mini-Games Controls
 
 • Wheel: Move / Steer
+
 • B: Fire / Confirm / Accelerate
+
 • A: Secondary action (Superzapper, Pong difficulty, handlebar recenter)
+
 • SELECT: Return to the 5-game selection menu
+
 • MODE: Exit Mini-Games back to the main screen
 
 💻 Compilation & Upload
 
 1. Install the Arduino IDE (1.8.x or 2.x).
-2. Install the HID-Project library (by NicoHood) via the Arduino Library Manager.
-3. Select Arduino Leonardo or Arduino Micro under Tools → Board.
-4. Open firmware/arduino_arcade_spinner/arduino_arcade_spinner.ino, compile, and upload.
+   
+3. Install the HID-Project library (by NicoHood) via the Arduino Library Manager.
+   
+5. Select Arduino Leonardo or Arduino Micro under Tools → Board.
+   
+7. Open firmware/arduino_arcade_spinner/arduino_arcade_spinner.ino, compile, and upload.
+   
 
 🙏 Credits & Acknowledgments
 
 • Inspired by the USB-Spinner project by tinkerbuild for the original hardware concept and rotary encoder spinner idea.
+
 • Uses the HID-Project library by NicoHood for native USB Mouse/Keyboard HID compatibility under Linux/Recalbox/Batocera.
