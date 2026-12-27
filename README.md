@@ -83,6 +83,37 @@ Piezo Buzzer (+)
 
 	D9	Hardware PWM output (Timer 1)
 
+### Wiring Diagram
+
+```text
+                       +-----------------------------+
+
+                       |   Arduino Pro Micro / Leo   |
+                       |        (ATmega32U4)         |
+                       |                             |
+  Optical Encoder      |                             |      128x64 OLED (SH1106)
+  +-------------+      |                             |      +------------------+
+
+  |   Phase A   |----->| D0 (RX / INT2)          D2  |<---->| SDA              |
+  |   Phase B   |----->| D1 (TX / INT3)          D3  |----->| SCL / SCK        |
+  |   VCC (5V)  |----->| VCC                     A0  |----->| VCC (or 5V)      |
+  |   GND       |----->| GND                     GND |----->| GND              |
+  +-------------+      |                             |      +------------------+
+
+                       |                             |
+  Arcade Buttons       |                             |      Piezo Buzzer
+  (Active LOW to GND)  |                             |      +------------------+
+  +-------------+      |                         D9  |----->| (+) Signal       |
+
+  |  Button A   |----->| D4                      GND |----->| (-) GND          |
+  |  Button B   |----->| D5                          |      +------------------+
+  |  SELECT     |----->| D6                          |
+  |  START      |----->| D14 (MISO)                  |
+  |  MODE (Cfg) |----->| D15 (SCLK)                  |
+  |  Common GND |----->| GND                         |
+  +-------------+      +-----------------------------+
+```
+
 🎮 Controls & Navigation
 
 
