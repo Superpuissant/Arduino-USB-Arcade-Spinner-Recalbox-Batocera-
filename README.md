@@ -5,7 +5,9 @@ A complete, ultra-optimized firmware for Arduino Pro Micro / Leonardo (ATmega32U
 ✨ Key Features
 
 • Dual USB HID Modes:
+
 	• Mouse Mode (MOUSE): 10 calibrated sensitivity profiles (from Tempest 72 PPR up to Puchi Carat 1944 PPR) with smooth scroll-wheel support for frontend game lists.
+
 	• Atari Mode (ATARI): Keyboard emulation (Left/Right arrow pulses) with 10 pulse-width profiles for classic console/computer paddle games.
 	
 • Recalbox & Batocera Support (R / B): Instant toggle between Recalbox mapping (pure mouse buttons) and Batocera mapping (mouse clicks + Select / Start / Hotkey keyboard shortcuts).
